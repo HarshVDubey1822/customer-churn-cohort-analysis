@@ -1,0 +1,165 @@
+{
+  "dataset": {
+    "name": "IBM Telco Customer Churn",
+    "rows": 7043,
+    "columns": 21,
+    "source": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
+    "licence": "published by IBM in the Apache-2.0 licensed telco-customer-churn-on-icp4d code pattern",
+    "blank_total_charges_rows": 11,
+    "blank_total_charges_tenure_values": [
+      0
+    ]
+  },
+  "overall": {
+    "customers": 7043,
+    "churned": 1869,
+    "churn_pct": 26.5,
+    "monthly_revenue_at_risk": 139130.85,
+    "monthly_revenue_total": 456116.6,
+    "annualised_revenue_at_risk": 1669570.2
+  },
+  "by_contract": [
+    {
+      "group": "Month-to-month",
+      "customers": 3875,
+      "churned": 1655,
+      "churn_pct": 42.7,
+      "avg_tenure_months": 18.0
+    },
+    {
+      "group": "One year",
+      "customers": 1473,
+      "churned": 166,
+      "churn_pct": 11.3,
+      "avg_tenure_months": 42.0
+    },
+    {
+      "group": "Two year",
+      "customers": 1695,
+      "churned": 48,
+      "churn_pct": 2.8,
+      "avg_tenure_months": 56.7
+    }
+  ],
+  "by_tenure_band": [
+    {
+      "group": "0-6 mo",
+      "customers": 1481,
+      "churned": 784,
+      "churn_pct": 52.9
+    },
+    {
+      "group": "7-12 mo",
+      "customers": 705,
+      "churned": 253,
+      "churn_pct": 35.9
+    },
+    {
+      "group": "13-24 mo",
+      "customers": 1024,
+      "churned": 294,
+      "churn_pct": 28.7
+    },
+    {
+      "group": "25-48 mo",
+      "customers": 1594,
+      "churned": 325,
+      "churn_pct": 20.4
+    },
+    {
+      "group": "49-72 mo",
+      "customers": 2239,
+      "churned": 213,
+      "churn_pct": 9.5
+    }
+  ],
+  "by_payment_method": [
+    {
+      "group": "Electronic check",
+      "customers": 2365,
+      "churned": 1071,
+      "churn_pct": 45.3
+    },
+    {
+      "group": "Mailed check",
+      "customers": 1612,
+      "churned": 308,
+      "churn_pct": 19.1
+    },
+    {
+      "group": "Bank transfer (automatic)",
+      "customers": 1544,
+      "churned": 258,
+      "churn_pct": 16.7
+    },
+    {
+      "group": "Credit card (automatic)",
+      "customers": 1522,
+      "churned": 232,
+      "churn_pct": 15.2
+    }
+  ],
+  "by_internet_service": [
+    {
+      "group": "Fiber optic",
+      "customers": 3096,
+      "churned": 1297,
+      "churn_pct": 41.9
+    },
+    {
+      "group": "DSL",
+      "customers": 2421,
+      "churned": 459,
+      "churn_pct": 19.0
+    },
+    {
+      "group": "No",
+      "customers": 1526,
+      "churned": 113,
+      "churn_pct": 7.4
+    }
+  ],
+  "retention_curve": {
+    "Month-to-month": {
+      "median_tenure_months": 12.0,
+      "pct_active": {
+        "0": 100.0,
+        "6": 65.99,
+        "12": 50.76,
+        "24": 31.02,
+        "48": 9.21,
+        "72": 0.05
+      }
+    },
+    "One year": {
+      "median_tenure_months": 44.0,
+      "pct_active": {
+        "0": 100.0,
+        "6": 97.83,
+        "12": 93.08,
+        "24": 79.57,
+        "48": 44.94,
+        "72": 1.15
+      }
+    },
+    "Two year": {
+      "median_tenure_months": 64.0,
+      "pct_active": {
+        "0": 100.0,
+        "6": 98.76,
+        "12": 96.52,
+        "24": 91.62,
+        "48": 75.75,
+        "72": 20.24
+      }
+    }
+  },
+  "sql_checks": {
+    "overall_matches": true,
+    "contract_rates_match": true,
+    "tenure_rates_match": true,
+    "payment_rates_match": true,
+    "revenue_at_risk_matches": true,
+    "retention_curve_matches": true
+  }
+}
