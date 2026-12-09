@@ -265,8 +265,9 @@ spec = {
     ],
     "charts": [
         {"id": "ten", "title": "Churn rate by months as a customer", "group": "tenure_band", "kind": "rate",
-         "order": TEN_ORDER, "note": "Tenure is measured at the snapshot, not at exit."},
-        {"id": "pay", "title": "Churn rate by payment method", "group": "PaymentMethod", "kind": "rate", "rotate": 18},
+         "order": TEN_ORDER, "note": "Months as a customer at the snapshot."},
+        {"id": "pay", "title": "Churn rate by payment method", "group": "PaymentMethod", "kind": "rate", "rotate": 18,
+         "note": "Churn rate for each payment method."},
         {"id": "inet", "title": "Churn rate by internet service", "group": "InternetService", "kind": "rate"},
         {"id": "charge", "title": "Average monthly charge", "group": "Contract", "kind": "mean",
          "note": "What the customers in view pay each month, on average."},
